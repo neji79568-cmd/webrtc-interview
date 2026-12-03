@@ -1,0 +1,26 @@
+
+appId: com.webrtc.interview
+productName: WebRTC Interview
+
+directories:
+  output: release
+
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: WebRTC Interview
+  artifactName: WebRTC-Interview-Setup-${version}.${ext}
